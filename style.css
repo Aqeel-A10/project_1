@@ -1,0 +1,74 @@
+.bg_body {
+    background-color: #32c4d4;
+}
+.bg_cream {
+    background-color: rgb(172, 233, 219);
+}
+.items {
+    border: 2px solid #040505;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.items img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+.items:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    border: 2px solid #040505;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.item:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+    border: 2px solid #040505;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.item img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+.dp{
+    border-radius: 100%;
+    width: 50px;
+    height: 50px;
+    
+   
+}
+.dp img{
+    border-radius: 100%;
+    width: 80px;
+    height: 80px;
+}
+.profile{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 2px solid #040505;
+    overflow: hidden;
+     
+}
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+    .gallery {
+      margin-top: 10px;
+    }
+    .nav-icon {
+      font-size: 1.5rem;
+      color: #fff;
+    }
+    .active-icon {
+      color: #1da1f2;
+    }
+
